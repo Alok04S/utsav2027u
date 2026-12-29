@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTSAV 2027 | Enter The Dark Clash</title>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <header>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="index.html"><img src="logo.png" class="nav-logo" alt="Logo"></a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="intercollegiate.html">Intercollegiate</a></li>
+            <li><a href="college_students.html">College Students</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="team.html">Team</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="nav-right">
+            <a href="index.html"><img src="CLogo.png" class="nav-logo" alt="Logo"></a>
+        </div>
+    </nav>
+    </header>
+    <section class="hero">
+        <!-- keep characters -->
+        <div class="hero-content" style="transform: rotate(-1deg);">
+            <h1>INTERCOLLEGIATE <span class="highlight">CLASH</span></h1>
+            <p>The Midnight Showdown Awaits – Colleges Bring Your Squad Into The Shadows</p>
+            <p class="sub-hero">2–3 January 2027 | SGGSIE&T, Nanded</p>
+
+            <div class="cta-buttons" style="margin: 40px 0;">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNO_AxLh8hIaCk_OSnmpVckyJtA1k6VxTiwrM8Qz0pxEwS6w/viewform?pli=1"
+                    class="btn primary" style="font-size: 1.1rem; padding: 20px 40px;">
+                    REGISTER YOUR TEAM NOW!
+                </a>
+                <a href="#events" class="btn secondary">View Categories</a>
+                <a href="event.html" class="btn secondary">Our Events</a>
+            </div>
+        </div>
+        <img src="char3.png" alt="Character left" class="cartoon-character char-left">
+        <img src="2.png" alt="Character right" class="cartoon-character char-right">
+    </section>
+
+    <!-- Quick stats bar -->
+    <section class="stats-bar"
+        style="background: var(--primary-color); color: white; padding: 40px; text-align: center;">
+        <div style="display: flex; justify-content: center; gap: 60px; flex-wrap: wrap;">
+            <div><strong>₹1,50,000+*</strong><br>Prize Pool<br>(Terms and Conditions applied)</div><br><br><br>
+            <br>
+            <div><strong>2–3 January 2027</strong><br>Grand Finale</div>
+            <div><strong>4 Haunting Categories</strong><br>Dance • Drama • Music • Face Painting</div>
+            <br>
+            <div><strong>Open to All Colleges</strong><br>Team Size 8–15</div>
+        </div>
+    </section>
+
+    <section class="highlights" id="events">
+        <h2>HOUSEFULL EVENTS</h2>
+        <div class="card-grid">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNO_AxLh8hIaCk_OSnmpVckyJtA1k6VxTiwrM8Qz0pxEwS6w/viewform?pli=1"
+                class="card" style="--card-bg: url('poster-intercollegiate-details.jpg'); --card-text-color: #ffffff;">
+                <h3>Dance!</h3>
+                <p>Rhythm, energy, electrifying performance. </p>
+                <p>(3rd January)</p>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNO_AxLh8hIaCk_OSnmpVckyJtA1k6VxTiwrM8Qz0pxEwS6w/viewform?pli=1"
+                class="card" style="--card-bg: url('poster-intercollegiate-details.jpg'); --card-text-color: #fff;">
+                <h3>Drama!</h3>
+                <p>Theatre, emotions, and powerful stage performance.</p>
+                <p>(2nd January)</p>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNO_AxLh8hIaCk_OSnmpVckyJtA1k6VxTiwrM8Qz0pxEwS6w/viewform?pli=1"
+                class="card" style="--card-bg: url('poster-intercollegiate-details.jpg'); --card-text-color: #ffffff;">
+                <h3>Music!</h3>
+                <p>Melodies, beats, and soulful vibes.</p>
+                <p>(2nd January)</p>
+            </a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNO_AxLh8hIaCk_OSnmpVckyJtA1k6VxTiwrM8Qz0pxEwS6w/viewform?pli=1"
+                class="card" style="--card-bg: url('poster-intercollegiate.jpg'); --card-text-color: #ffffff;">
+                <h3>Face Painting!</h3>
+                <p>Colors, creativity, and artistic expression.</p>
+                <p>(3rd January)</p>
+            </a>
+        </div>
+    </section>
+
+    <script>    // Hamburger menu toggle
+        document.addEventListener('DOMContentLoaded', () => {
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+
+            hamburger.addEventListener('click', () => {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                }
+            });
+        });</script>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <img src="logo.png" alt="UTSAV Logo" class="footer-logo">
+                <h3>UTSAV 2027</h3>
+                <p>SGGSIE&T, Nanded</p>
+            </div>
+
+            <div class="footer-center">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="intercollegiate.html">Intercollegiate</a>
+                <a href="college_students.html">College Students</a>
+                <a href="event.html">Events</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="team.html">Team</a>
+            </div>
+
+            <div class="footer-right">
+                <h4>UTSAV Head 2027</h4>
+                <p>Mr. Jugrajsingh Bungai</p>
+                <p>📞 9545754485</p>
+                <h4>Cultural Secretary</h4>
+                <p>Ms. Priyanka Shinde</p>
+                <h4>PRC Main</h4>
+                <p>Murlikrishna Bhendekar</p>
+                <p>📞 8446458717</p>
+                <h4>Contact</h4>
+                <p>📍 SGGSIE&T, Nanded</p>
+                <a href="mailto:utsav@sggs.ac.in">📧 utsav@sggs.ac.in</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2027 UTSAV • Designed by <span>ALOK SINGH</span>
+        </div>
+    </footer>
+
+</body>
+
+</html>

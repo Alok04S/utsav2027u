@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>UTSAV 2K27 | Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="event.css"> <!-- Horror redesigned CSS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="inner-page">
+  <!-- HEADER -->
+  <header>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <a href="index.html"><img src="logo.png" class="nav-logo" alt="Logo"></a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="intercollegiate.html">Intercollegiate</a></li>
+        <li><a href="college_students.html">College Students</a></li>
+        <li><a href="event.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-right">
+        <a href="index.html"><img src="CLogo.png" class="nav-logo" alt="Logo"></a>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- HERO: Haunted journey -->
+  <section class="events-hero">
+    <div class="hero-overlay"></div>
+    <h1>Events</h1>
+    <p>The Haunted Journey to UTSAV 2K27</p>
+  </section>
+
+  <!-- TIMELINE: Haunted vertical cards -->
+  <section class="events-timeline">
+    <div class="timeline-line"></div>
+
+    <div class="event-card">
+      <img src="char3.png" alt="Navrang Character" class="event-character">
+      <div class="event-info">
+        <span class="event-date">29 September 2026</span>
+        <h2>Navrang</h2>
+        <p>A vibrant night of rhythm, tradition, and celebration — where twirling chaniya cholis, energetic beats, and
+          colorful lights bring the campus alive with the spirit of Garba.</p>
+      </div>
+      <div class="event-details">
+        Highlights:
+
+        <p>Live DJ &amp; Dhol beats with traditional Garba and Dandiya rounds</p>
+
+        <p>Best Dressed (Navrang King &amp; Queen) competition</p>
+
+        <p>Couple &amp; Group Dance Showdown</p>
+
+        <p>Open dance floor for freestyle Garba vibes</p>
+
+        <p>Themed photo booth with festive décor</p>
+
+        <p>Networking through dance circles and team formations</p>
+
+        <p>Energy-packed finale round with surprise song twists</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="poster-traditional-day.jpg" alt="UTSAV 27 Traditional Day Poster" class="event-poster">
+      <div class="event-info">
+        <span class="event-date">25 December 2026 • Textile Lawn • 10:00 AM</span>
+        <h2>Traditional Day</h2>
+        <p>A celebration of roots, heritage, and regional attire — Friday, 25 December at Textile Lawn (10:00 AM).</p>
+      </div>
+      <div class="event-details">
+        <img src="poster-traditional-day.jpg" alt="Traditional Day Official Poster" class="modal-poster">
+        Highlights:
+
+        <p>Venue &amp; Time: Textile Lawn, Friday 25 December at 10:00 AM</p>
+
+        <p>Ethnic ramp walk showcasing regional attire</p>
+
+        <p>Cultural performances (folk dance, music, poetry)</p>
+
+        <p>Traditional food stalls &amp; cultural corners</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="poster-mega-audition.jpg" alt="UTSAV 27 Mega Audition Poster" class="event-poster">
+      <div class="event-info">
+        <span class="event-date">25 December 2026</span>
+        <h2>Mega Audition</h2>
+        <p>The battleground of raw talent — where dancers, singers, actors, and anchors step forward to claim their place on the grand stage.</p>
+      </div>
+      <div class="event-details">
+        <img src="poster-mega-audition-qr.jpg" alt="Mega Audition Registration QR Poster" class="modal-poster">
+        Highlights:
+
+        <p>Open auditions for dance, singing, acting, anchoring &amp; more</p>
+
+        <p>Scan the QR code in the poster above to register</p>
+
+        <p>Panel of judges with live feedback &amp; wild card entries</p>
+
+        <p>Shortlisting finalists for the UTSAV 2K27 main stage</p>
+      </div>
+    </div>
+
+    <div class="event-card finale">
+      <img src="logo.png" alt="UTSAV 2K27 Emblem" class="event-character">
+      <canvas class="confetti-canvas"></canvas> <!-- For interactive confetti -->
+      <div class="event-info">
+        <span class="event-date">1, 2, 3 January 2027</span>
+        <h2>UTSAV 2K27</h2>
+        <p>The haunting climax: Performances, awards, and midnight extravaganza across three unforgettable nights.</p>
+      </div>
+      <div class="event-details">Highlights:
+
+        <p>Cultural nights with dance, music, and drama performances</p>
+
+        <p>Inter-departmental competitions and fun challenge zones</p>
+
+        <p>Celebrity night / DJ night with live crowd engagement</p>
+
+        <p>Grand fashion show featuring theme-based showcases</p>
+
+        <p>Showcase of finalists from Mega Audition</p>
+
+        <p>Food festival &amp; stall zone with regional flavors</p>
+
+        <p>Awards ceremony &amp; emotional closing night</p>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="poster-intercollegiate.jpg" alt="Intercollegiate Competition Poster" class="event-poster">
+      <div class="event-info">
+        <span class="event-date">2 &amp; 3 January 2027</span>
+        <h2>Intercollegiate Clash</h2>
+        <p>Colleges from across Maharashtra collide in Drama, Music, Dance, and Face Painting for the grand prize pool.</p>
+      </div>
+      <div class="event-details">
+        <img src="poster-intercollegiate-details.jpg" alt="Intercollegiate Competition Rulebook and Schedule Poster" class="modal-poster">
+        Highlights:
+
+        <p>Drama (Skit &amp; Streetplay) &amp; Music (Golden Voices, Swaranjali, Rap) — 2nd January 2027</p>
+
+        <p>Dance (Solo, Duo &amp; Group) &amp; Face Painting — 3rd January 2027</p>
+
+        <p>Scan the QR codes above for Registration &amp; Rule Book</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL: Interactive popup for event details -->
+  <div id="event-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+      <div id="modal-details"></div>
+    </div>
+  </div>
+  <script>  // Hamburger menu toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const hamburger = document.querySelector('.hamburger');
+      const navLinks = document.querySelector('.nav-links');
+
+      hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navLinks.classList.toggle('active');
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          hamburger.classList.remove('active');
+          navLinks.classList.remove('active');
+        });
+      });
+
+      // Close mobile menu when clicking outside
+      document.addEventListener('click', (e) => {
+        if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
+          hamburger.classList.remove('active');
+          navLinks.classList.remove('active');
+        }
+      });
+    });</script>
+
+  <script src="event.js"></script> <!-- New JS -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <img src="logo.png" alt="UTSAV Logo" class="footer-logo">
+        <h3>UTSAV 2027</h3>
+        <p>SGGSIE&T, Nanded</p>
+      </div>
+
+      <div class="footer-center">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="intercollegiate.html">Intercollegiate</a>
+        <a href="college_students.html">College Students</a>
+        <a href="event.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Team</a>
+      </div>
+
+      <div class="footer-right">
+        <h4>Contact</h4>
+        <p>📍 SGGSIE&T, Nanded</p>
+        <p>📧 utsav@sggs.ac.in</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2027 UTSAV • Designed by <span>ALOK SINGH</span>
+    </div>
+  </footer>
+</body>
+
+</html>
