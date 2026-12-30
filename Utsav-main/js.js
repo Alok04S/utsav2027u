@@ -426,10 +426,8 @@ window.addEventListener("load", () => {
         }
     };
 
-    const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (localStorage.getItem("utsavSafeMode") === "true" || prefersReduced) {
-        applySafeMode(true);
-    }
+    // Default to Haunted Mode; only enable Safe Mode if explicitly toggled by the user
+    applySafeMode(localStorage.getItem("utsavSafeMode") === "true");
 
     if (safeModeBtn) {
         safeModeBtn.addEventListener("click", () => {
